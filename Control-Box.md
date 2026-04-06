@@ -2,4 +2,5 @@
 
 [Panel mount USB-B to A receptacle](https://www.amazon.ca/dp/B09FL8LLZS)
 
-<img width="767" height="769" alt="image" src="https://github.com/user-attachments/assets/a885561a-9c9a-428d-baed-06978994b48c" />
+<img width="154" height="154" alt="image" src="https://github.com/user-attachments/assets/efcd0231-e8a7-421a-8d3c-987c1741e872" />
+
